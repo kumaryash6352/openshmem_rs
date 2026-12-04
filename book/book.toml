@@ -1,7 +1,6 @@
 [book]
 authors = ["Yash Kumar"]
 language = "en"
-multilingual = false
 src = "src"
 title = "OpenSHMEM-rs Guide"
 
