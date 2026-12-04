@@ -345,7 +345,7 @@ impl ShmemCtx {
     /// -1 if the team is invalid.
     pub fn team_n_pes<'a>(&'a self, team: Handle<'a, Team>) -> Option<PE> {
         // SAFETY: Since we've a CTX, the library has been initialized.
-        let raw = unsafe { shmem_team_my_pe(team.ptr as _) };
+        let raw = unsafe { shmem_team_n_pes(team.ptr as _) };
         if raw == -1 {
             None
         } else {
